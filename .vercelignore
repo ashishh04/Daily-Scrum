@@ -1,0 +1,12 @@
+# Kept off Vercel: team data, local test files and build output (Vercel builds dist/ itself)
+export/
+seed/
+test/
+dist/
+harness.html
+app.js
+.playwright-mcp/
+.env
+.env.*
+!.env.example
+*.log

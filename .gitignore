@@ -1,0 +1,16 @@
+node_modules/
+dist/
+# team data: never commit
+export/
+seed/
+# secrets
+.env
+.env.*
+!.env.example
+# Vercel CLI link
+.vercel/
+# local test output and the artifact build (rebuild with npm run build)
+harness.html
+/app.js
+.playwright-mcp/
+*.log

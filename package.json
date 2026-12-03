@@ -1,0 +1,27 @@
+{
+  "name": "daily-scrum-tracker",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily Scrum Tracker: one React app built two ways, as the claude.ai artifact and as a Vercel + Supabase site",
+  "scripts": {
+    "build": "node tools/build.mjs artifact",
+    "build:web": "node tools/build.mjs web",
+    "dev": "node tools/build.mjs web --dev && node tools/dev-server.mjs",
+    "dev:fake": "node tools/build.mjs web --dev --fake && node tools/dev-server.mjs --fake",
+    "export-sql": "node tools/export-to-sql.mjs",
+    "db:setup": "node tools/db-setup.mjs",
+    "watch": "esbuild src/main.jsx --bundle --format=iife --jsx=automatic --target=es2020 --define:process.env.NODE_ENV=\\\"development\\\" --outfile=app.js --watch"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.16.0",
+    "@supabase/supabase-js": "2.120.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "pg": "8.23.1",
+    "ws": "8.23.1"
+  }
+}
